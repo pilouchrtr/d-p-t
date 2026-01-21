@@ -1,0 +1,13 @@
+<!doctype html> 
+ <html lang="fr">
+  <head>
+   <meta charset="UTF-8">
+   <link rel="stylesheet" type="text/css" href="../CSS/style.css">
+   <title> Titre </title>
+  </head>
+   <h1>Bonjour</h1>
+   <h2>Salut</h2>
+   <body>
+   <p>C'est moi</p>
+  </body>
+</html>
